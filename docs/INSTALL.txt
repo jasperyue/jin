@@ -1,0 +1,15 @@
+Jin · macOS 13+
+
+退出旧版，将 Jin.app 拖到 Applications，再从「应用程序」打开。
+点击菜单栏中的电池表情即可调整设置。Jin 不显示 Dock 图标。
+如需登录时启动，请在 Jin 的菜单中启用，并停用旧版的登录项。
+
+Quit the previous version, drag Jin.app to Applications and open it there.
+Click the battery face in the menu bar to change settings. Jin has no Dock icon.
+To launch at login, enable it in Jin and disable any previous login item.
+
+本版本使用本地签名，未经过 Apple 公证。
+This build is ad-hoc signed and has not been notarized by Apple.
+
+应用图标改编自 Battery Buddy。
+App icon adapted from https://batterybuddy.app/images/Icon3x-p-500.png
