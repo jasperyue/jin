@@ -13,4 +13,4 @@
 "login_error_title" = "无法更新登录启动设置";
 "login_error_body" = "请先将 Jin.app 放入 Applications 文件夹后重试。";
 "ok" = "好";
-"credits" = "一颗名叫 Jin 的小电池。\n用 🍍 充电，用 ❤️ 打造。";
+"credits" = "一颗名叫 Jin 的小电池。";

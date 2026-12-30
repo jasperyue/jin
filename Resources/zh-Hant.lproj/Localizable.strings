@@ -13,4 +13,4 @@
 "login_error_title" = "無法更新登入啟動設定";
 "login_error_body" = "請先將 Jin.app 放入 Applications 資料夾後重試。";
 "ok" = "好";
-"credits" = "一顆名叫 Jin 的小電池。\n用 🍍 充電，用 ❤️ 打造。";
+"credits" = "一顆名叫 Jin 的小電池。";
